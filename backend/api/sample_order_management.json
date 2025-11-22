@@ -1,0 +1,310 @@
+{
+  "total": 5,
+  "items": [
+    {
+      "attentionLevel": "none",
+      "contractId": "2a107b8f",
+      "taskId": "dbaf8058",
+      "clientCompany": "sample",
+      "order": {
+        "receivedAt": "2025-10-20T09:08:10Z",
+        "executionMonth": "sample",
+        "executionDeadline": "2025-10-20",
+        "quotationDate": "2025-10-20"
+      },
+      "schedule": {
+        "plannedDate": "sample",
+        "statusBadge": "sample",
+        "cssClass": "sample"
+      },
+      "management": {
+        "type": "assetcom",
+        "primeCategory": "sample",
+        "contractors": [
+          "sample",
+          "sample"
+        ]
+      },
+      "location": {
+        "building": "sample",
+        "unit": "sample",
+        "serviceLabel": "sample"
+      },
+      "status": {
+        "code": 0,
+        "label": "受付",
+        "progress": {
+          "percent": 0,
+          "tone": "neutral"
+        }
+      },
+      "assignment": {
+        "registeredBy": "sample",
+        "personInCharge": "sample"
+      },
+      "billing": {
+        "amount": "sample",
+        "purchasePrice": "sample",
+        "grossProfit": "sample",
+        "grossMargin": "sample"
+      },
+      "reporting": {
+        "quotationMessage": "sample",
+        "reportMessage": "sample",
+        "latestLink": "sample"
+      },
+      "communication": {
+        "handoverNotes": "メモ: サンプルテキスト",
+        "officeMemo": "メモ: サンプルテキスト"
+      },
+      "actions": {
+        "detailMode": 15,
+        "formAction": "sample"
+      }
+    },
+    {
+      "attentionLevel": "none",
+      "contractId": "d2b47fab",
+      "taskId": "5d7d3cf0",
+      "clientCompany": "sample",
+      "order": {
+        "receivedAt": "2025-10-20T09:08:10Z",
+        "executionMonth": "sample",
+        "executionDeadline": "2025-10-20",
+        "quotationDate": "2025-10-20"
+      },
+      "schedule": {
+        "plannedDate": "sample",
+        "statusBadge": "sample",
+        "cssClass": "sample"
+      },
+      "management": {
+        "type": "assetcom",
+        "primeCategory": "sample",
+        "contractors": [
+          "sample",
+          "sample"
+        ]
+      },
+      "location": {
+        "building": "sample",
+        "unit": "sample",
+        "serviceLabel": "sample"
+      },
+      "status": {
+        "code": 0,
+        "label": "受付",
+        "progress": {
+          "percent": 0,
+          "tone": "neutral"
+        }
+      },
+      "assignment": {
+        "registeredBy": "sample",
+        "personInCharge": "sample"
+      },
+      "billing": {
+        "amount": "sample",
+        "purchasePrice": "sample",
+        "grossProfit": "sample",
+        "grossMargin": "sample"
+      },
+      "reporting": {
+        "quotationMessage": "sample",
+        "reportMessage": "sample",
+        "latestLink": "sample"
+      },
+      "communication": {
+        "handoverNotes": "メモ: サンプルテキスト",
+        "officeMemo": "メモ: サンプルテキスト"
+      },
+      "actions": {
+        "detailMode": 15,
+        "formAction": "sample"
+      }
+    },
+    {
+      "attentionLevel": "none",
+      "contractId": "ab080f65",
+      "taskId": "6f40bbf0",
+      "clientCompany": "sample",
+      "order": {
+        "receivedAt": "2025-10-20T09:08:10Z",
+        "executionMonth": "sample",
+        "executionDeadline": "2025-10-20",
+        "quotationDate": "2025-10-20"
+      },
+      "schedule": {
+        "plannedDate": "sample",
+        "statusBadge": "sample",
+        "cssClass": "sample"
+      },
+      "management": {
+        "type": "assetcom",
+        "primeCategory": "sample",
+        "contractors": [
+          "sample",
+          "sample"
+        ]
+      },
+      "location": {
+        "building": "sample",
+        "unit": "sample",
+        "serviceLabel": "sample"
+      },
+      "status": {
+        "code": 0,
+        "label": "受付",
+        "progress": {
+          "percent": 0,
+          "tone": "neutral"
+        }
+      },
+      "assignment": {
+        "registeredBy": "sample",
+        "personInCharge": "sample"
+      },
+      "billing": {
+        "amount": "sample",
+        "purchasePrice": "sample",
+        "grossProfit": "sample",
+        "grossMargin": "sample"
+      },
+      "reporting": {
+        "quotationMessage": "sample",
+        "reportMessage": "sample",
+        "latestLink": "sample"
+      },
+      "communication": {
+        "handoverNotes": "メモ: サンプルテキスト",
+        "officeMemo": "メモ: サンプルテキスト"
+      },
+      "actions": {
+        "detailMode": 15,
+        "formAction": "sample"
+      }
+    },
+    {
+      "attentionLevel": "none",
+      "contractId": "d91e142e",
+      "taskId": "f0559623",
+      "clientCompany": "sample",
+      "order": {
+        "receivedAt": "2025-10-20T09:08:10Z",
+        "executionMonth": "sample",
+        "executionDeadline": "2025-10-20",
+        "quotationDate": "2025-10-20"
+      },
+      "schedule": {
+        "plannedDate": "sample",
+        "statusBadge": "sample",
+        "cssClass": "sample"
+      },
+      "management": {
+        "type": "assetcom",
+        "primeCategory": "sample",
+        "contractors": [
+          "sample",
+          "sample"
+        ]
+      },
+      "location": {
+        "building": "sample",
+        "unit": "sample",
+        "serviceLabel": "sample"
+      },
+      "status": {
+        "code": 0,
+        "label": "受付",
+        "progress": {
+          "percent": 0,
+          "tone": "neutral"
+        }
+      },
+      "assignment": {
+        "registeredBy": "sample",
+        "personInCharge": "sample"
+      },
+      "billing": {
+        "amount": "sample",
+        "purchasePrice": "sample",
+        "grossProfit": "sample",
+        "grossMargin": "sample"
+      },
+      "reporting": {
+        "quotationMessage": "sample",
+        "reportMessage": "sample",
+        "latestLink": "sample"
+      },
+      "communication": {
+        "handoverNotes": "メモ: サンプルテキスト",
+        "officeMemo": "メモ: サンプルテキスト"
+      },
+      "actions": {
+        "detailMode": 15,
+        "formAction": "sample"
+      }
+    },
+    {
+      "attentionLevel": "none",
+      "contractId": "1de4b7bb",
+      "taskId": "c893337c",
+      "clientCompany": "sample",
+      "order": {
+        "receivedAt": "2025-10-20T09:08:10Z",
+        "executionMonth": "sample",
+        "executionDeadline": "2025-10-20",
+        "quotationDate": "2025-10-20"
+      },
+      "schedule": {
+        "plannedDate": "sample",
+        "statusBadge": "sample",
+        "cssClass": "sample"
+      },
+      "management": {
+        "type": "assetcom",
+        "primeCategory": "sample",
+        "contractors": [
+          "sample",
+          "sample"
+        ]
+      },
+      "location": {
+        "building": "sample",
+        "unit": "sample",
+        "serviceLabel": "sample"
+      },
+      "status": {
+        "code": 0,
+        "label": "受付",
+        "progress": {
+          "percent": 0,
+          "tone": "neutral"
+        }
+      },
+      "assignment": {
+        "registeredBy": "sample",
+        "personInCharge": "sample"
+      },
+      "billing": {
+        "amount": "sample",
+        "purchasePrice": "sample",
+        "grossProfit": "sample",
+        "grossMargin": "sample"
+      },
+      "reporting": {
+        "quotationMessage": "sample",
+        "reportMessage": "sample",
+        "latestLink": "sample"
+      },
+      "communication": {
+        "handoverNotes": "メモ: サンプルテキスト",
+        "officeMemo": "メモ: サンプルテキスト"
+      },
+      "actions": {
+        "detailMode": 15,
+        "formAction": "sample"
+      }
+    }
+  ]
+}

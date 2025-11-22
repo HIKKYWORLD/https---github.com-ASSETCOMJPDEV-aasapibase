@@ -1,0 +1,7 @@
+Options +ExecCGI
+AddHandler cgi-script .py
+
+RewriteEngine On
+# main.py自身はRewrite対象外にし、すべて main.py へ PATH_INFO付きで転送
+RewriteCond %{REQUEST_URI} !/main.py
+RewriteRule ^(.*)$ main.py/$1 [QSA,L]

@@ -1,0 +1,36 @@
+# Dependencies / build
+node_modules/
+dist/
+dist-ssr
+*.local
+
+# Logs
+logs
+*.log
+lerna-debug.log*
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / IDE
+.vscode/
+!.vscode/extensions.json
+.idea
+*.njsproj
+*.ntvs*
+*.sln
+*.suo
+*.sw?
+
+# OS
+.DS_Store
+
+# Archives
+*.zip
+
+# Project-specific
+.github/
+archive/
+pref/
+spec/
